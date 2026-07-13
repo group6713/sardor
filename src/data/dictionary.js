@@ -1,0 +1,242 @@
+export const LANGS = [
+  { code: "uz", label: "O'zbekcha" },
+  { code: "ru", label: "Русский" },
+  { code: "en", label: "English" },
+];
+
+export const dictionary = {
+  uz: {
+    brand: "SilkTrip",
+    tagline: "O'zbekiston bo'ylab shaxsiy sayohat rejalashtiruvchi",
+    nav_planner: "Reja tuzish",
+    nav_about: "Qanday ishlaydi",
+
+    hero_badge: "Yandex va Instagram sharhlari asosida tavsiyalar",
+    hero_title: "Byudjetingizga mos, mazali va qulay sayohat rejasini bir necha soniyada oling",
+    hero_subtitle:
+      "Toshkent, Samarqand va Buxorodagi eng yaxshi milliy taomxonalar va mehmonxonalarni tanlang — biz esa byudjetingiz va ta'mingizga mos kunma-kun reja tuzib beramiz.",
+    hero_cta: "Sayohatni rejalashtirish",
+    hero_stat_cities: "shahar",
+    hero_stat_places: "tekshirilgan joy",
+    hero_stat_rating: "o'rtacha reyting",
+
+    form_title: "Sayohatingiz haqida ayting",
+    form_subtitle: "Bir necha savolga javob bering — qolganini biz hal qilamiz",
+    form_city: "Qaysi shaharga borasiz?",
+    form_days: "Necha kun qolasiz?",
+    form_days_unit: "kun",
+    form_travelers: "Necha kishi?",
+    form_budget: "Umumiy byudjetingiz (USD)",
+    form_budget_hint: "Mehmonxona, ovqat va sayrlar shu summaga kiradi",
+    form_food: "Ovqatlanish afzalligingiz",
+    food_national: "Milliy taomlar (osh, shashlik, manti...)",
+    food_mixed: "Aralash (milliy + zamonaviy)",
+    food_vegetarian: "Vegetarian / yengil taomlar",
+    form_hotel: "Mehmonxona darajasi",
+    hotel_budget: "Tejamkor",
+    hotel_comfort: "Qulay (o'rtacha)",
+    hotel_luxury: "Hashamatli",
+    form_submit: "Mukammal reja tuzish",
+    form_generating: "Reja tuzilmoqda...",
+
+    results_title: "sizning shaxsiy sayohat rejangiz",
+    results_subtitle_prefix: "kun",
+    results_budget_title: "Byudjet taqsimoti",
+    budget_hotel: "Mehmonxona",
+    budget_food: "Ovqatlanish",
+    budget_extra: "Sayr va transport",
+    budget_buffer: "Zaxira mablag'",
+    budget_total: "Jami taxminiy xarajat",
+    budget_remaining: "Byudjetdan qoladi",
+    budget_over: "Byudjetdan oshib ketadi",
+    budget_adjusted_note: "Byudjetingizga moslab, tavsiya darajasi biroz tejamkor tomonga o'zgartirildi.",
+
+    hotel_recommended: "Tavsiya etilgan mehmonxona",
+    hotel_alternatives: "Boshqa yaxshi variantlar",
+    per_night: "kecha",
+    reviews_based_on: "sharh asosida",
+    source_note: "Yandex xaritalar va Instagram mehmon sharhlariga asoslangan reyting",
+
+    itinerary_title: "Kunma-kun reja",
+    day_label: "kun",
+    morning: "Ertalab",
+    lunch: "Tushlik",
+    afternoon: "Kunduzi",
+    dinner: "Kechki ovqat",
+    evening_tip: "Kechqurun maslahat",
+    free_time: "Erkin vaqt / xarid qilish",
+    est_price_pp: "kishi boshiga",
+
+    food_alternatives: "Yana yaxshi taomxonalar",
+    top_picks_title: "Eng yaxshi milliy taomxonalar",
+
+    disclaimer_title: "Muhim eslatma",
+    disclaimer_text:
+      "Ushbu tavsiyalar Yandex xaritalar va Instagramdagi mehmon sharhlari, umumiy obro' va mashhurlik asosida tuzilgan namunaviy ma'lumotlar bazasiga tayanadi. Sayohatdan oldin narx va ish vaqtini joyning o'zidan yoki rasmiy sahifasidan tasdiqlashni tavsiya qilamiz.",
+
+    footer_rights: "Barcha huquqlar himoyalangan.",
+    footer_made: "O'zbekiston bo'ylab sayohatchilar uchun ishtiyoq bilan yaratildi",
+
+    edit_search: "Qidiruvni o'zgartirish",
+    tag_label: "Xususiyatlar",
+    rating_label: "Reyting",
+  },
+
+  ru: {
+    brand: "SilkTrip",
+    tagline: "Персональный планировщик путешествий по Узбекистану",
+    nav_planner: "Планировщик",
+    nav_about: "Как это работает",
+
+    hero_badge: "Рекомендации на основе отзывов Яндекса и Instagram",
+    hero_title: "Получите вкусный и комфортный план поездки по вашему бюджету за секунды",
+    hero_subtitle:
+      "Выберите лучшие национальные рестораны и отели в Ташкенте, Самарканде и Бухаре — мы составим план по дням под ваш бюджет и вкус.",
+    hero_cta: "Спланировать поездку",
+    hero_stat_cities: "города",
+    hero_stat_places: "проверенных мест",
+    hero_stat_rating: "средний рейтинг",
+
+    form_title: "Расскажите о своей поездке",
+    form_subtitle: "Ответьте на несколько вопросов — остальное сделаем мы",
+    form_city: "Куда вы едете?",
+    form_days: "Сколько дней?",
+    form_days_unit: "дней",
+    form_travelers: "Сколько человек?",
+    form_budget: "Ваш общий бюджет (USD)",
+    form_budget_hint: "Отель, еда и экскурсии входят в эту сумму",
+    form_food: "Предпочтения в еде",
+    food_national: "Национальная кухня (плов, шашлык, манты...)",
+    food_mixed: "Смешанная (национальная + современная)",
+    food_vegetarian: "Вегетарианская / лёгкая еда",
+    form_hotel: "Уровень отеля",
+    hotel_budget: "Экономичный",
+    hotel_comfort: "Комфортный",
+    hotel_luxury: "Люкс",
+    form_submit: "Составить идеальный план",
+    form_generating: "Составляем план...",
+
+    results_title: "ваш персональный план поездки",
+    results_subtitle_prefix: "дней",
+    results_budget_title: "Распределение бюджета",
+    budget_hotel: "Отель",
+    budget_food: "Питание",
+    budget_extra: "Экскурсии и транспорт",
+    budget_buffer: "Резерв",
+    budget_total: "Итого приблизительно",
+    budget_remaining: "Останется от бюджета",
+    budget_over: "Превышение бюджета",
+    budget_adjusted_note: "Уровень рекомендаций немного снижен, чтобы уложиться в ваш бюджет.",
+
+    hotel_recommended: "Рекомендованный отель",
+    hotel_alternatives: "Другие хорошие варианты",
+    per_night: "ночь",
+    reviews_based_on: "отзывов",
+    source_note: "Рейтинг на основе Яндекс Карт и отзывов гостей в Instagram",
+
+    itinerary_title: "План по дням",
+    day_label: "день",
+    morning: "Утро",
+    lunch: "Обед",
+    afternoon: "День",
+    dinner: "Ужин",
+    evening_tip: "Совет на вечер",
+    free_time: "Свободное время / шопинг",
+    est_price_pp: "на человека",
+
+    food_alternatives: "Ещё хорошие рестораны",
+    top_picks_title: "Лучшие национальные рестораны",
+
+    disclaimer_title: "Важное примечание",
+    disclaimer_text:
+      "Рекомендации основаны на демонстрационной базе данных, составленной с учётом отзывов на Яндекс Картах и в Instagram, а также общей репутации заведений. Перед поездкой уточняйте цены и часы работы напрямую у заведения.",
+
+    footer_rights: "Все права защищены.",
+    footer_made: "Создано с любовью для путешественников по Узбекистану",
+
+    edit_search: "Изменить запрос",
+    tag_label: "Особенности",
+    rating_label: "Рейтинг",
+  },
+
+  en: {
+    brand: "SilkTrip",
+    tagline: "Your personal Uzbekistan trip planner",
+    nav_planner: "Planner",
+    nav_about: "How it works",
+
+    hero_badge: "Recommendations based on Yandex & Instagram reviews",
+    hero_title: "Get a delicious, comfortable trip plan that fits your budget in seconds",
+    hero_subtitle:
+      "Pick the best national restaurants and hotels in Tashkent, Samarkand and Bukhara — we'll build a day-by-day plan matched to your budget and taste.",
+    hero_cta: "Plan my trip",
+    hero_stat_cities: "cities",
+    hero_stat_places: "vetted places",
+    hero_stat_rating: "average rating",
+
+    form_title: "Tell us about your trip",
+    form_subtitle: "Answer a few questions — we'll handle the rest",
+    form_city: "Where are you headed?",
+    form_days: "How many days?",
+    form_days_unit: "days",
+    form_travelers: "How many travelers?",
+    form_budget: "Your total budget (USD)",
+    form_budget_hint: "Hotel, food and sightseeing are covered by this amount",
+    form_food: "Food preference",
+    food_national: "National cuisine (plov, shashlik, manti...)",
+    food_mixed: "Mixed (national + modern)",
+    food_vegetarian: "Vegetarian / light meals",
+    form_hotel: "Hotel comfort level",
+    hotel_budget: "Budget",
+    hotel_comfort: "Comfort",
+    hotel_luxury: "Luxury",
+    form_submit: "Build my perfect plan",
+    form_generating: "Building your plan...",
+
+    results_title: "your personal trip plan",
+    results_subtitle_prefix: "days",
+    results_budget_title: "Budget breakdown",
+    budget_hotel: "Hotel",
+    budget_food: "Food",
+    budget_extra: "Sightseeing & transport",
+    budget_buffer: "Buffer",
+    budget_total: "Estimated total",
+    budget_remaining: "Left from budget",
+    budget_over: "Over budget",
+    budget_adjusted_note: "We slightly lowered the recommendation tier to fit your budget.",
+
+    hotel_recommended: "Recommended hotel",
+    hotel_alternatives: "Other great options",
+    per_night: "night",
+    reviews_based_on: "reviews",
+    source_note: "Rating based on Yandex Maps and guest reviews on Instagram",
+
+    itinerary_title: "Day-by-day plan",
+    day_label: "day",
+    morning: "Morning",
+    lunch: "Lunch",
+    afternoon: "Afternoon",
+    dinner: "Dinner",
+    evening_tip: "Evening tip",
+    free_time: "Free time / shopping",
+    est_price_pp: "per person",
+
+    food_alternatives: "More great restaurants",
+    top_picks_title: "Best national restaurants",
+
+    disclaimer_title: "Important note",
+    disclaimer_text:
+      "These recommendations rely on a curated demo database built from the general reputation, Yandex Maps and Instagram guest reviews of each place. Please confirm prices and opening hours with the venue before your trip.",
+
+    footer_rights: "All rights reserved.",
+    footer_made: "Made with care for travelers exploring Uzbekistan",
+
+    edit_search: "Edit search",
+    tag_label: "Highlights",
+    rating_label: "Rating",
+  },
+};
+
+export function t(lang, key) {
+  return dictionary[lang]?.[key] ?? dictionary.uz[key] ?? key;
+}
